@@ -46,7 +46,7 @@ public class AnomalyJsonToStringPayloadFn extends RichMapFunction<String, String
 		super.open(parameters);
 	}
 
-	private static enum measureTypes {
+	public static enum measureTypes {
 		CONTINUOUS, SAMPLED_REACTOR_FEED_STREAM6, SAMPLED_PURGE_GAS_ANALYSIS_STREAM9, SAMPLED_PRODUCT_ANALYSIS_STREAM11;
 	}
 
